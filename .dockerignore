@@ -1,0 +1,14 @@
+.git/
+.github/
+.venv/
+**/node_modules/
+**/.venv/
+**/__pycache__/
+**/*.pyc
+**/.pytest_cache/
+**/*.egg-info/
+extended/frontend/dist/
+1st-year-hardcoded/
+*.log
+.DS_Store
+Thumbs.db

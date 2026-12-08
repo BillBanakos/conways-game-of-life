@@ -1,0 +1,12 @@
+services:
+  life-lab:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: conways-game-of-life-extended:latest
+    container_name: life-lab-studio
+    ports:
+      - "8000:8000"
+    environment:
+      - LIFE_LAB_STATIC_DIR=/app/static
+    restart: unless-stopped
